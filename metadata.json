@@ -1,0 +1,6 @@
+{
+  "name": "聲語錄音室",
+  "description": "專業 AI 聲音生成工作室，支援自然單人語音合成、客製化聲線設計與雙人對話劇本錄製。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
